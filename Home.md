@@ -1,7 +1,7 @@
 Welcome to the framework-vr-metaverse wiki!
 
 <p align="center">
-  <img src="https://github.com/mickluis/framework-vr-metaverse/issues/1#issue-1852414617" alt="UXF banner" width=500 />
+  <img src="[https://github.com/mickluis/framework-vr-metaverse/issues/1#issue-1852414617" alt="UXF banner](https://user-images.githubusercontent.com/60415183/260886477-ac25d16e-7d83-4c1e-90a7-ff6d42ccb742.png)" width=500 />
 
 </p>
 
